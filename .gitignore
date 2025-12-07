@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Build
+build/
+
+# Firebase
+.firebase/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
